@@ -1,0 +1,2945 @@
+{
+  "corpus_stats": {
+    "files_scanned": 1612,
+    "total_sentences": 5458872,
+    "total_content_tokens": 57267377
+  },
+  "sentence_starts": {
+    "upos": [
+      {
+        "tag": "NOUN",
+        "count": 1606211,
+        "pct": 29.42
+      },
+      {
+        "tag": "PRON",
+        "count": 930002,
+        "pct": 17.04
+      },
+      {
+        "tag": "PROPN",
+        "count": 675276,
+        "pct": 12.37
+      },
+      {
+        "tag": "DET",
+        "count": 461566,
+        "pct": 8.46
+      },
+      {
+        "tag": "ADV",
+        "count": 408045,
+        "pct": 7.47
+      },
+      {
+        "tag": "ADJ",
+        "count": 387908,
+        "pct": 7.11
+      },
+      {
+        "tag": "VERB",
+        "count": 262410,
+        "pct": 4.81
+      },
+      {
+        "tag": "CCONJ",
+        "count": 229693,
+        "pct": 4.21
+      },
+      {
+        "tag": "INTJ",
+        "count": 170670,
+        "pct": 3.13
+      },
+      {
+        "tag": "NUM",
+        "count": 150992,
+        "pct": 2.77
+      },
+      {
+        "tag": "SCONJ",
+        "count": 140880,
+        "pct": 2.58
+      },
+      {
+        "tag": "X",
+        "count": 28832,
+        "pct": 0.53
+      },
+      {
+        "tag": "ADP",
+        "count": 5087,
+        "pct": 0.09
+      },
+      {
+        "tag": "PART",
+        "count": 850,
+        "pct": 0.02
+      },
+      {
+        "tag": "AUX",
+        "count": 368,
+        "pct": 0.01
+      },
+      {
+        "tag": "SYM",
+        "count": 82,
+        "pct": 0.0
+      }
+    ],
+    "morph_top50": [
+      {
+        "tag": "NOUN[Case=Nom]",
+        "count": 689116,
+        "pct": 12.62
+      },
+      {
+        "tag": "PROPN[Case=Nom]",
+        "count": 498300,
+        "pct": 9.13
+      },
+      {
+        "tag": "ADV",
+        "count": 375288,
+        "pct": 6.87
+      },
+      {
+        "tag": "ADJ",
+        "count": 374951,
+        "pct": 6.87
+      },
+      {
+        "tag": "DET[PronType=Dem]",
+        "count": 334973,
+        "pct": 6.14
+      },
+      {
+        "tag": "PRON[Case=Nom,Number=Sing,PronType=Prs]",
+        "count": 245472,
+        "pct": 4.5
+      },
+      {
+        "tag": "CCONJ",
+        "count": 229693,
+        "pct": 4.21
+      },
+      {
+        "tag": "INTJ",
+        "count": 170670,
+        "pct": 3.13
+      },
+      {
+        "tag": "NOUN[Case=Nom,Poss]",
+        "count": 161847,
+        "pct": 2.96
+      },
+      {
+        "tag": "SCONJ",
+        "count": 140879,
+        "pct": 2.58
+      },
+      {
+        "tag": "NOUN[Case=Gen]",
+        "count": 139430,
+        "pct": 2.55
+      },
+      {
+        "tag": "PROPN[Case=Gen]",
+        "count": 105279,
+        "pct": 1.93
+      },
+      {
+        "tag": "NOUN[Case=Dat]",
+        "count": 92756,
+        "pct": 1.7
+      },
+      {
+        "tag": "PRON[Case=Gen,Number=Sing,PronType=Prs]",
+        "count": 85554,
+        "pct": 1.57
+      },
+      {
+        "tag": "NOUN[Case=Loc]",
+        "count": 84292,
+        "pct": 1.54
+      },
+      {
+        "tag": "NUM[NumType=Card]",
+        "count": 82827,
+        "pct": 1.52
+      },
+      {
+        "tag": "VERB[VerbForm=Conv]",
+        "count": 80085,
+        "pct": 1.47
+      },
+      {
+        "tag": "NOUN[Case=Abl]",
+        "count": 73133,
+        "pct": 1.34
+      },
+      {
+        "tag": "PRON[Case=Abl,PronType=Dem]",
+        "count": 71488,
+        "pct": 1.31
+      },
+      {
+        "tag": "NOUN[Case=Acc]",
+        "count": 67863,
+        "pct": 1.24
+      },
+      {
+        "tag": "PRON[Case=Nom,Number=Plur,PronType=Prs]",
+        "count": 63039,
+        "pct": 1.15
+      },
+      {
+        "tag": "DET[PronType=Ind]",
+        "count": 60041,
+        "pct": 1.1
+      },
+      {
+        "tag": "NOUN[Case=Acc,Poss]",
+        "count": 56100,
+        "pct": 1.03
+      },
+      {
+        "tag": "PRON[Case=Nom,PronType=Dem]",
+        "count": 49173,
+        "pct": 0.9
+      },
+      {
+        "tag": "NOUN[Case=Nom,Number=Plur]",
+        "count": 48754,
+        "pct": 0.89
+      },
+      {
+        "tag": "PRON[Case=Gen,PronType=Dem]",
+        "count": 44742,
+        "pct": 0.82
+      },
+      {
+        "tag": "VERB[VerbForm=Inf]",
+        "count": 44008,
+        "pct": 0.81
+      },
+      {
+        "tag": "DET[PronType=Tot]",
+        "count": 43095,
+        "pct": 0.79
+      },
+      {
+        "tag": "VERB[Tense=Past,VerbForm=Part]",
+        "count": 41277,
+        "pct": 0.76
+      },
+      {
+        "tag": "NUM[NumType=Ord]",
+        "count": 40907,
+        "pct": 0.75
+      },
+      {
+        "tag": "PRON[Case=Nom,PronType=Int]",
+        "count": 36644,
+        "pct": 0.67
+      },
+      {
+        "tag": "NOUN[Case=Dat,Poss]",
+        "count": 34786,
+        "pct": 0.64
+      },
+      {
+        "tag": "PRON[Case=Acc,PronType=Dem]",
+        "count": 34236,
+        "pct": 0.63
+      },
+      {
+        "tag": "NOUN[Case=Loc,Poss]",
+        "count": 31450,
+        "pct": 0.58
+      },
+      {
+        "tag": "PRON[Case=Gen,Number=Plur,PronType=Prs]",
+        "count": 31073,
+        "pct": 0.57
+      },
+      {
+        "tag": "PRON[Case=Acc,Number=Sing,PronType=Prs]",
+        "count": 30600,
+        "pct": 0.56
+      },
+      {
+        "tag": "X",
+        "count": 28831,
+        "pct": 0.53
+      },
+      {
+        "tag": "PRON[Case=Dat,Number=Sing,PronType=Prs]",
+        "count": 28452,
+        "pct": 0.52
+      },
+      {
+        "tag": "PRON[Case=Dat,PronType=Dem]",
+        "count": 27566,
+        "pct": 0.5
+      },
+      {
+        "tag": "VERB[Mood=Imp,Number=Sing,VerbForm=Fin]",
+        "count": 25648,
+        "pct": 0.47
+      },
+      {
+        "tag": "NOUN[Case=Abl,Poss]",
+        "count": 24412,
+        "pct": 0.45
+      },
+      {
+        "tag": "NOUN[Case=Gen,Number=Plur]",
+        "count": 22154,
+        "pct": 0.41
+      },
+      {
+        "tag": "PRON[PronType=Dem]",
+        "count": 21659,
+        "pct": 0.4
+      },
+      {
+        "tag": "PROPN[Case=Dat]",
+        "count": 21222,
+        "pct": 0.39
+      },
+      {
+        "tag": "VERB[Mood=Ind,Number=Sing,Tense=Past,VerbForm=Fin]",
+        "count": 19125,
+        "pct": 0.35
+      },
+      {
+        "tag": "ADV[Case=Nom]",
+        "count": 18199,
+        "pct": 0.33
+      },
+      {
+        "tag": "PRON[Case=Nom,Poss,PronType=Prs]",
+        "count": 17953,
+        "pct": 0.33
+      },
+      {
+        "tag": "PROPN[Case=Loc]",
+        "count": 16325,
+        "pct": 0.3
+      },
+      {
+        "tag": "NOUN",
+        "count": 14951,
+        "pct": 0.27
+      },
+      {
+        "tag": "PROPN[Case=Acc]",
+        "count": 14839,
+        "pct": 0.27
+      }
+    ]
+  },
+  "sentence_ends": {
+    "upos": [
+      {
+        "tag": "VERB",
+        "count": 2734733,
+        "pct": 50.1
+      },
+      {
+        "tag": "AUX",
+        "count": 1266165,
+        "pct": 23.19
+      },
+      {
+        "tag": "NOUN",
+        "count": 551049,
+        "pct": 10.09
+      },
+      {
+        "tag": "ADJ",
+        "count": 418241,
+        "pct": 7.66
+      },
+      {
+        "tag": "PART",
+        "count": 197985,
+        "pct": 3.63
+      },
+      {
+        "tag": "PRON",
+        "count": 91509,
+        "pct": 1.68
+      },
+      {
+        "tag": "PROPN",
+        "count": 85741,
+        "pct": 1.57
+      },
+      {
+        "tag": "ADV",
+        "count": 42966,
+        "pct": 0.79
+      },
+      {
+        "tag": "NUM",
+        "count": 26382,
+        "pct": 0.48
+      },
+      {
+        "tag": "INTJ",
+        "count": 25585,
+        "pct": 0.47
+      },
+      {
+        "tag": "ADP",
+        "count": 11396,
+        "pct": 0.21
+      },
+      {
+        "tag": "CCONJ",
+        "count": 5161,
+        "pct": 0.09
+      },
+      {
+        "tag": "X",
+        "count": 845,
+        "pct": 0.02
+      },
+      {
+        "tag": "SYM",
+        "count": 489,
+        "pct": 0.01
+      },
+      {
+        "tag": "DET",
+        "count": 441,
+        "pct": 0.01
+      },
+      {
+        "tag": "SCONJ",
+        "count": 184,
+        "pct": 0.0
+      }
+    ],
+    "morph_top50": [
+      {
+        "tag": "VERB[Mood=Ind,Number=Sing,Tense=Past,VerbForm=Fin]",
+        "count": 1438919,
+        "pct": 26.36
+      },
+      {
+        "tag": "VERB[Mood=Ind,Number=Sing,Tense=Pres,VerbForm=Fin]",
+        "count": 739716,
+        "pct": 13.55
+      },
+      {
+        "tag": "AUX[Mood=Ind,Number=Sing,Tense=Past,VerbForm=Fin]",
+        "count": 624908,
+        "pct": 11.45
+      },
+      {
+        "tag": "AUX[Mood=Ind,Number=Sing,Tense=Pres,VerbForm=Fin]",
+        "count": 519730,
+        "pct": 9.52
+      },
+      {
+        "tag": "ADJ",
+        "count": 417011,
+        "pct": 7.64
+      },
+      {
+        "tag": "NOUN[Case=Nom]",
+        "count": 262939,
+        "pct": 4.82
+      },
+      {
+        "tag": "PART",
+        "count": 197985,
+        "pct": 3.63
+      },
+      {
+        "tag": "NOUN[Case=Nom,Poss]",
+        "count": 125872,
+        "pct": 2.31
+      },
+      {
+        "tag": "VERB[Mood=Ind,Number=Sing,Tense=Past,VerbForm=Fin,Voice=Pass]",
+        "count": 104298,
+        "pct": 1.91
+      },
+      {
+        "tag": "VERB[Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin]",
+        "count": 88536,
+        "pct": 1.62
+      },
+      {
+        "tag": "PROPN[Case=Nom]",
+        "count": 81379,
+        "pct": 1.49
+      },
+      {
+        "tag": "VERB[Mood=Ind,Number=Sing,Tense=Pres,VerbForm=Fin,Voice=Pass]",
+        "count": 62156,
+        "pct": 1.14
+      },
+      {
+        "tag": "VERB[Mood=Imp,Number=Sing,VerbForm=Fin]",
+        "count": 59065,
+        "pct": 1.08
+      },
+      {
+        "tag": "VERB[Mood=Ind,Number=Plur,Tense=Pres,VerbForm=Fin]",
+        "count": 41832,
+        "pct": 0.77
+      },
+      {
+        "tag": "AUX[Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin]",
+        "count": 38593,
+        "pct": 0.71
+      },
+      {
+        "tag": "VERB[Mood=Opt,Number=Sing,VerbForm=Fin]",
+        "count": 36334,
+        "pct": 0.67
+      },
+      {
+        "tag": "VERB[VerbForm=Conv]",
+        "count": 34503,
+        "pct": 0.63
+      },
+      {
+        "tag": "VERB[VerbForm=Inf]",
+        "count": 31848,
+        "pct": 0.58
+      },
+      {
+        "tag": "ADV",
+        "count": 30428,
+        "pct": 0.56
+      },
+      {
+        "tag": "NOUN",
+        "count": 27779,
+        "pct": 0.51
+      },
+      {
+        "tag": "AUX[Mood=Ind,Number=Plur,Tense=Pres,VerbForm=Fin]",
+        "count": 26245,
+        "pct": 0.48
+      },
+      {
+        "tag": "INTJ",
+        "count": 25585,
+        "pct": 0.47
+      },
+      {
+        "tag": "NOUN[Case=Nom,Number=Plur]",
+        "count": 25124,
+        "pct": 0.46
+      },
+      {
+        "tag": "PRON[Case=Nom,PronType=Int]",
+        "count": 22084,
+        "pct": 0.4
+      },
+      {
+        "tag": "VERB[Mood=Ind,Number=Sing,VerbForm=Fin]",
+        "count": 20034,
+        "pct": 0.37
+      },
+      {
+        "tag": "NOUN[Case=Loc,Poss]",
+        "count": 17386,
+        "pct": 0.32
+      },
+      {
+        "tag": "PRON[Case=Nom,PronType=Dem]",
+        "count": 17256,
+        "pct": 0.32
+      },
+      {
+        "tag": "AUX[Mood=Opt,Number=Sing,VerbForm=Fin]",
+        "count": 16327,
+        "pct": 0.3
+      },
+      {
+        "tag": "NOUN[Case=Loc]",
+        "count": 16102,
+        "pct": 0.29
+      },
+      {
+        "tag": "PRON[Case=Nom,Number=Sing,PronType=Prs]",
+        "count": 15268,
+        "pct": 0.28
+      },
+      {
+        "tag": "NUM[NumType=Card,Ord]",
+        "count": 12994,
+        "pct": 0.24
+      },
+      {
+        "tag": "NOUN[Case=Acc,Poss]",
+        "count": 12835,
+        "pct": 0.24
+      },
+      {
+        "tag": "ADV[PronType=Int]",
+        "count": 12536,
+        "pct": 0.23
+      },
+      {
+        "tag": "VERB[Mood=Ind,Number=Plur,Tense=Past,VerbForm=Fin,Voice=Pass]",
+        "count": 11818,
+        "pct": 0.22
+      },
+      {
+        "tag": "NOUN[Case=Dat]",
+        "count": 11788,
+        "pct": 0.22
+      },
+      {
+        "tag": "AUX[Mood=Imp,Number=Sing,VerbForm=Fin]",
+        "count": 11537,
+        "pct": 0.21
+      },
+      {
+        "tag": "ADP",
+        "count": 11396,
+        "pct": 0.21
+      },
+      {
+        "tag": "VERB[Case=Nom,VerbForm=Ger]",
+        "count": 11174,
+        "pct": 0.2
+      },
+      {
+        "tag": "NOUN[Case=Nom,Number=Plur,Poss]",
+        "count": 9862,
+        "pct": 0.18
+      },
+      {
+        "tag": "NOUN[Case=Dat,Poss]",
+        "count": 7752,
+        "pct": 0.14
+      },
+      {
+        "tag": "NOUN[Case=Abl]",
+        "count": 6770,
+        "pct": 0.12
+      },
+      {
+        "tag": "NUM[NumType=Card]",
+        "count": 6560,
+        "pct": 0.12
+      },
+      {
+        "tag": "VERB[Mood=Ind,Number=Sing,Tense=Past,VerbForm=Fin,Voice=Rcp]",
+        "count": 6161,
+        "pct": 0.11
+      },
+      {
+        "tag": "PRON[Case=Nom,Poss,PronType=Prs]",
+        "count": 5681,
+        "pct": 0.1
+      },
+      {
+        "tag": "NOUN[Case=Acc]",
+        "count": 5512,
+        "pct": 0.1
+      },
+      {
+        "tag": "CCONJ",
+        "count": 5161,
+        "pct": 0.09
+      },
+      {
+        "tag": "NOUN[Case=Gen]",
+        "count": 4900,
+        "pct": 0.09
+      },
+      {
+        "tag": "AUX[Mood=Des,Number=Sing,Tense=Fut,VerbForm=Fin]",
+        "count": 4759,
+        "pct": 0.09
+      },
+      {
+        "tag": "NOUN[Case=Abl,Poss]",
+        "count": 4735,
+        "pct": 0.09
+      },
+      {
+        "tag": "NUM[Case=Nom,NumType=Card,Poss]",
+        "count": 4101,
+        "pct": 0.08
+      }
+    ]
+  },
+  "top_sentence_upos_patterns": [
+    {
+      "pattern": "NOUN + VERB",
+      "count": 28342,
+      "pct": 0.519
+    },
+    {
+      "pattern": "NOUN + NOUN + VERB",
+      "count": 21112,
+      "pct": 0.387
+    },
+    {
+      "pattern": "PROPN",
+      "count": 17901,
+      "pct": 0.328
+    },
+    {
+      "pattern": "NOUN",
+      "count": 16214,
+      "pct": 0.297
+    },
+    {
+      "pattern": "INTJ",
+      "count": 15471,
+      "pct": 0.283
+    },
+    {
+      "pattern": "VERB",
+      "count": 14799,
+      "pct": 0.271
+    },
+    {
+      "pattern": "PRON + VERB",
+      "count": 14109,
+      "pct": 0.258
+    },
+    {
+      "pattern": "NOUN + NOUN",
+      "count": 12845,
+      "pct": 0.235
+    },
+    {
+      "pattern": "NOUN + VERB + VERB",
+      "count": 12133,
+      "pct": 0.222
+    },
+    {
+      "pattern": "PROPN + NOUN",
+      "count": 10853,
+      "pct": 0.199
+    },
+    {
+      "pattern": "PROPN + NOUN + VERB",
+      "count": 10504,
+      "pct": 0.192
+    },
+    {
+      "pattern": "NOUN + NOUN + NOUN + VERB",
+      "count": 10191,
+      "pct": 0.187
+    },
+    {
+      "pattern": "PRON + NOUN + VERB",
+      "count": 9553,
+      "pct": 0.175
+    },
+    {
+      "pattern": "NOUN + VERB + AUX",
+      "count": 9530,
+      "pct": 0.175
+    },
+    {
+      "pattern": "NOUN + VERB + NOUN + VERB",
+      "count": 9147,
+      "pct": 0.168
+    },
+    {
+      "pattern": "NOUN + ADJ",
+      "count": 8692,
+      "pct": 0.159
+    },
+    {
+      "pattern": "VERB + VERB",
+      "count": 8226,
+      "pct": 0.151
+    },
+    {
+      "pattern": "ADJ + NOUN",
+      "count": 7849,
+      "pct": 0.144
+    },
+    {
+      "pattern": "PRON",
+      "count": 7625,
+      "pct": 0.14
+    },
+    {
+      "pattern": "NOUN + NOUN + VERB + VERB",
+      "count": 7262,
+      "pct": 0.133
+    },
+    {
+      "pattern": "PRON + PRON + VERB",
+      "count": 6758,
+      "pct": 0.124
+    },
+    {
+      "pattern": "ADV + VERB",
+      "count": 6619,
+      "pct": 0.121
+    },
+    {
+      "pattern": "NOUN + ADV + VERB",
+      "count": 6529,
+      "pct": 0.12
+    },
+    {
+      "pattern": "NOUN + NOUN + NOUN",
+      "count": 6441,
+      "pct": 0.118
+    },
+    {
+      "pattern": "PRON + ADV + VERB",
+      "count": 6053,
+      "pct": 0.111
+    },
+    {
+      "pattern": "PROPN + PROPN",
+      "count": 6050,
+      "pct": 0.111
+    },
+    {
+      "pattern": "NOUN + NOUN + VERB + AUX",
+      "count": 5913,
+      "pct": 0.108
+    },
+    {
+      "pattern": "NUM + NOUN",
+      "count": 5539,
+      "pct": 0.101
+    },
+    {
+      "pattern": "VERB + AUX",
+      "count": 5538,
+      "pct": 0.101
+    },
+    {
+      "pattern": "PROPN + VERB",
+      "count": 5428,
+      "pct": 0.099
+    },
+    {
+      "pattern": "PRON + VERB + VERB",
+      "count": 5347,
+      "pct": 0.098
+    },
+    {
+      "pattern": "NOUN + NOUN + ADJ",
+      "count": 5160,
+      "pct": 0.095
+    },
+    {
+      "pattern": "ADJ",
+      "count": 5064,
+      "pct": 0.093
+    },
+    {
+      "pattern": "ADJ + NOUN + VERB",
+      "count": 5040,
+      "pct": 0.092
+    },
+    {
+      "pattern": "PRON + VERB + AUX",
+      "count": 4714,
+      "pct": 0.086
+    },
+    {
+      "pattern": "PRON + NOUN",
+      "count": 4465,
+      "pct": 0.082
+    },
+    {
+      "pattern": "DET + NOUN + VERB",
+      "count": 4396,
+      "pct": 0.081
+    },
+    {
+      "pattern": "PROPN + NOUN + NOUN + VERB",
+      "count": 4351,
+      "pct": 0.08
+    },
+    {
+      "pattern": "PROPN + VERB + VERB",
+      "count": 4282,
+      "pct": 0.078
+    },
+    {
+      "pattern": "ADV + NOUN + VERB",
+      "count": 4264,
+      "pct": 0.078
+    },
+    {
+      "pattern": "VERB + NOUN + VERB",
+      "count": 4132,
+      "pct": 0.076
+    },
+    {
+      "pattern": "NOUN + NOUN + NOUN + NOUN + VERB",
+      "count": 4059,
+      "pct": 0.074
+    },
+    {
+      "pattern": "NOUN + VERB + NOUN",
+      "count": 4049,
+      "pct": 0.074
+    },
+    {
+      "pattern": "NOUN + NOUN + VERB + NOUN + VERB",
+      "count": 3997,
+      "pct": 0.073
+    },
+    {
+      "pattern": "PROPN + NOUN + VERB + VERB",
+      "count": 3802,
+      "pct": 0.07
+    },
+    {
+      "pattern": "INTJ + NOUN",
+      "count": 3616,
+      "pct": 0.066
+    },
+    {
+      "pattern": "NOUN + VERB + NOUN + NOUN + VERB",
+      "count": 3450,
+      "pct": 0.063
+    },
+    {
+      "pattern": "ADJ + NOUN + NOUN + VERB",
+      "count": 3446,
+      "pct": 0.063
+    },
+    {
+      "pattern": "NOUN + PRON + VERB",
+      "count": 3337,
+      "pct": 0.061
+    },
+    {
+      "pattern": "NOUN + VERB + VERB + AUX",
+      "count": 3263,
+      "pct": 0.06
+    }
+  ],
+  "top_short_upos_patterns_len_le_6": [
+    {
+      "pattern": "NOUN + VERB",
+      "count": 28342,
+      "pct": 0.519
+    },
+    {
+      "pattern": "NOUN + NOUN + VERB",
+      "count": 21112,
+      "pct": 0.387
+    },
+    {
+      "pattern": "PROPN",
+      "count": 17901,
+      "pct": 0.328
+    },
+    {
+      "pattern": "NOUN",
+      "count": 16214,
+      "pct": 0.297
+    },
+    {
+      "pattern": "INTJ",
+      "count": 15471,
+      "pct": 0.283
+    },
+    {
+      "pattern": "VERB",
+      "count": 14799,
+      "pct": 0.271
+    },
+    {
+      "pattern": "PRON + VERB",
+      "count": 14109,
+      "pct": 0.258
+    },
+    {
+      "pattern": "NOUN + NOUN",
+      "count": 12845,
+      "pct": 0.235
+    },
+    {
+      "pattern": "NOUN + VERB + VERB",
+      "count": 12133,
+      "pct": 0.222
+    },
+    {
+      "pattern": "PROPN + NOUN",
+      "count": 10853,
+      "pct": 0.199
+    },
+    {
+      "pattern": "PROPN + NOUN + VERB",
+      "count": 10504,
+      "pct": 0.192
+    },
+    {
+      "pattern": "NOUN + NOUN + NOUN + VERB",
+      "count": 10191,
+      "pct": 0.187
+    },
+    {
+      "pattern": "PRON + NOUN + VERB",
+      "count": 9553,
+      "pct": 0.175
+    },
+    {
+      "pattern": "NOUN + VERB + AUX",
+      "count": 9530,
+      "pct": 0.175
+    },
+    {
+      "pattern": "NOUN + VERB + NOUN + VERB",
+      "count": 9147,
+      "pct": 0.168
+    },
+    {
+      "pattern": "NOUN + ADJ",
+      "count": 8692,
+      "pct": 0.159
+    },
+    {
+      "pattern": "VERB + VERB",
+      "count": 8226,
+      "pct": 0.151
+    },
+    {
+      "pattern": "ADJ + NOUN",
+      "count": 7849,
+      "pct": 0.144
+    },
+    {
+      "pattern": "PRON",
+      "count": 7625,
+      "pct": 0.14
+    },
+    {
+      "pattern": "NOUN + NOUN + VERB + VERB",
+      "count": 7262,
+      "pct": 0.133
+    },
+    {
+      "pattern": "PRON + PRON + VERB",
+      "count": 6758,
+      "pct": 0.124
+    },
+    {
+      "pattern": "ADV + VERB",
+      "count": 6619,
+      "pct": 0.121
+    },
+    {
+      "pattern": "NOUN + ADV + VERB",
+      "count": 6529,
+      "pct": 0.12
+    },
+    {
+      "pattern": "NOUN + NOUN + NOUN",
+      "count": 6441,
+      "pct": 0.118
+    },
+    {
+      "pattern": "PRON + ADV + VERB",
+      "count": 6053,
+      "pct": 0.111
+    },
+    {
+      "pattern": "PROPN + PROPN",
+      "count": 6050,
+      "pct": 0.111
+    },
+    {
+      "pattern": "NOUN + NOUN + VERB + AUX",
+      "count": 5913,
+      "pct": 0.108
+    },
+    {
+      "pattern": "NUM + NOUN",
+      "count": 5539,
+      "pct": 0.101
+    },
+    {
+      "pattern": "VERB + AUX",
+      "count": 5538,
+      "pct": 0.101
+    },
+    {
+      "pattern": "PROPN + VERB",
+      "count": 5428,
+      "pct": 0.099
+    },
+    {
+      "pattern": "PRON + VERB + VERB",
+      "count": 5347,
+      "pct": 0.098
+    },
+    {
+      "pattern": "NOUN + NOUN + ADJ",
+      "count": 5160,
+      "pct": 0.095
+    },
+    {
+      "pattern": "ADJ",
+      "count": 5064,
+      "pct": 0.093
+    },
+    {
+      "pattern": "ADJ + NOUN + VERB",
+      "count": 5040,
+      "pct": 0.092
+    },
+    {
+      "pattern": "PRON + VERB + AUX",
+      "count": 4714,
+      "pct": 0.086
+    },
+    {
+      "pattern": "PRON + NOUN",
+      "count": 4465,
+      "pct": 0.082
+    },
+    {
+      "pattern": "DET + NOUN + VERB",
+      "count": 4396,
+      "pct": 0.081
+    },
+    {
+      "pattern": "PROPN + NOUN + NOUN + VERB",
+      "count": 4351,
+      "pct": 0.08
+    },
+    {
+      "pattern": "PROPN + VERB + VERB",
+      "count": 4282,
+      "pct": 0.078
+    },
+    {
+      "pattern": "ADV + NOUN + VERB",
+      "count": 4264,
+      "pct": 0.078
+    },
+    {
+      "pattern": "VERB + NOUN + VERB",
+      "count": 4132,
+      "pct": 0.076
+    },
+    {
+      "pattern": "NOUN + NOUN + NOUN + NOUN + VERB",
+      "count": 4059,
+      "pct": 0.074
+    },
+    {
+      "pattern": "NOUN + VERB + NOUN",
+      "count": 4049,
+      "pct": 0.074
+    },
+    {
+      "pattern": "NOUN + NOUN + VERB + NOUN + VERB",
+      "count": 3997,
+      "pct": 0.073
+    },
+    {
+      "pattern": "PROPN + NOUN + VERB + VERB",
+      "count": 3802,
+      "pct": 0.07
+    },
+    {
+      "pattern": "INTJ + NOUN",
+      "count": 3616,
+      "pct": 0.066
+    },
+    {
+      "pattern": "NOUN + VERB + NOUN + NOUN + VERB",
+      "count": 3450,
+      "pct": 0.063
+    },
+    {
+      "pattern": "ADJ + NOUN + NOUN + VERB",
+      "count": 3446,
+      "pct": 0.063
+    },
+    {
+      "pattern": "NOUN + PRON + VERB",
+      "count": 3337,
+      "pct": 0.061
+    },
+    {
+      "pattern": "NOUN + VERB + VERB + AUX",
+      "count": 3263,
+      "pct": 0.06
+    }
+  ],
+  "upos_bigrams_top60": [
+    {
+      "bigram": "NOUN -> VERB",
+      "count": 6821267,
+      "pct": 13.166
+    },
+    {
+      "bigram": "NOUN -> NOUN",
+      "count": 6438482,
+      "pct": 12.427
+    },
+    {
+      "bigram": "VERB -> NOUN",
+      "count": 3100736,
+      "pct": 5.985
+    },
+    {
+      "bigram": "VERB -> VERB",
+      "count": 3054145,
+      "pct": 5.895
+    },
+    {
+      "bigram": "ADJ -> NOUN",
+      "count": 2626621,
+      "pct": 5.07
+    },
+    {
+      "bigram": "VERB -> AUX",
+      "count": 1819876,
+      "pct": 3.513
+    },
+    {
+      "bigram": "NOUN -> ADJ",
+      "count": 1712739,
+      "pct": 3.306
+    },
+    {
+      "bigram": "DET -> NOUN",
+      "count": 1456842,
+      "pct": 2.812
+    },
+    {
+      "bigram": "PROPN -> NOUN",
+      "count": 1021244,
+      "pct": 1.971
+    },
+    {
+      "bigram": "NOUN -> ADV",
+      "count": 949815,
+      "pct": 1.833
+    },
+    {
+      "bigram": "PRON -> NOUN",
+      "count": 934674,
+      "pct": 1.804
+    },
+    {
+      "bigram": "ADV -> VERB",
+      "count": 890984,
+      "pct": 1.72
+    },
+    {
+      "bigram": "VERB -> ADJ",
+      "count": 809800,
+      "pct": 1.563
+    },
+    {
+      "bigram": "PRON -> VERB",
+      "count": 746872,
+      "pct": 1.442
+    },
+    {
+      "bigram": "ADV -> NOUN",
+      "count": 735753,
+      "pct": 1.42
+    },
+    {
+      "bigram": "NUM -> NOUN",
+      "count": 672666,
+      "pct": 1.298
+    },
+    {
+      "bigram": "NOUN -> PRON",
+      "count": 666054,
+      "pct": 1.286
+    },
+    {
+      "bigram": "ADJ -> VERB",
+      "count": 565839,
+      "pct": 1.092
+    },
+    {
+      "bigram": "NOUN -> PROPN",
+      "count": 560803,
+      "pct": 1.082
+    },
+    {
+      "bigram": "NOUN -> AUX",
+      "count": 537394,
+      "pct": 1.037
+    },
+    {
+      "bigram": "NOUN -> ADP",
+      "count": 517160,
+      "pct": 0.998
+    },
+    {
+      "bigram": "VERB -> PRON",
+      "count": 499488,
+      "pct": 0.964
+    },
+    {
+      "bigram": "PROPN -> PROPN",
+      "count": 474955,
+      "pct": 0.917
+    },
+    {
+      "bigram": "VERB -> ADV",
+      "count": 461541,
+      "pct": 0.891
+    },
+    {
+      "bigram": "AUX -> NOUN",
+      "count": 456220,
+      "pct": 0.881
+    },
+    {
+      "bigram": "CCONJ -> NOUN",
+      "count": 441026,
+      "pct": 0.851
+    },
+    {
+      "bigram": "NOUN -> DET",
+      "count": 420768,
+      "pct": 0.812
+    },
+    {
+      "bigram": "ADV -> ADJ",
+      "count": 397419,
+      "pct": 0.767
+    },
+    {
+      "bigram": "AUX -> VERB",
+      "count": 397025,
+      "pct": 0.766
+    },
+    {
+      "bigram": "ADP -> NOUN",
+      "count": 367388,
+      "pct": 0.709
+    },
+    {
+      "bigram": "ADJ -> ADJ",
+      "count": 354133,
+      "pct": 0.684
+    },
+    {
+      "bigram": "PRON -> ADV",
+      "count": 352856,
+      "pct": 0.681
+    },
+    {
+      "bigram": "NOUN -> CCONJ",
+      "count": 345502,
+      "pct": 0.667
+    },
+    {
+      "bigram": "PROPN -> VERB",
+      "count": 340372,
+      "pct": 0.657
+    },
+    {
+      "bigram": "NOUN -> NUM",
+      "count": 339510,
+      "pct": 0.655
+    },
+    {
+      "bigram": "VERB -> PROPN",
+      "count": 329112,
+      "pct": 0.635
+    },
+    {
+      "bigram": "ADJ -> AUX",
+      "count": 327502,
+      "pct": 0.632
+    },
+    {
+      "bigram": "PRON -> PRON",
+      "count": 322748,
+      "pct": 0.623
+    },
+    {
+      "bigram": "PRON -> ADJ",
+      "count": 295697,
+      "pct": 0.571
+    },
+    {
+      "bigram": "AUX -> AUX",
+      "count": 259804,
+      "pct": 0.501
+    },
+    {
+      "bigram": "VERB -> DET",
+      "count": 252759,
+      "pct": 0.488
+    },
+    {
+      "bigram": "ADP -> VERB",
+      "count": 233208,
+      "pct": 0.45
+    },
+    {
+      "bigram": "X -> VERB",
+      "count": 220479,
+      "pct": 0.426
+    },
+    {
+      "bigram": "VERB -> PART",
+      "count": 216821,
+      "pct": 0.419
+    },
+    {
+      "bigram": "ADV -> PRON",
+      "count": 201877,
+      "pct": 0.39
+    },
+    {
+      "bigram": "ADV -> ADV",
+      "count": 201419,
+      "pct": 0.389
+    },
+    {
+      "bigram": "VERB -> ADP",
+      "count": 192136,
+      "pct": 0.371
+    },
+    {
+      "bigram": "VERB -> CCONJ",
+      "count": 181115,
+      "pct": 0.35
+    },
+    {
+      "bigram": "AUX -> ADJ",
+      "count": 164444,
+      "pct": 0.317
+    },
+    {
+      "bigram": "PRON -> ADP",
+      "count": 162241,
+      "pct": 0.313
+    },
+    {
+      "bigram": "AUX -> PRON",
+      "count": 161128,
+      "pct": 0.311
+    },
+    {
+      "bigram": "ADV -> DET",
+      "count": 158516,
+      "pct": 0.306
+    },
+    {
+      "bigram": "PROPN -> ADJ",
+      "count": 158356,
+      "pct": 0.306
+    },
+    {
+      "bigram": "DET -> ADJ",
+      "count": 155765,
+      "pct": 0.301
+    },
+    {
+      "bigram": "PRON -> DET",
+      "count": 149145,
+      "pct": 0.288
+    },
+    {
+      "bigram": "PROPN -> ADV",
+      "count": 131904,
+      "pct": 0.255
+    },
+    {
+      "bigram": "CCONJ -> PRON",
+      "count": 129608,
+      "pct": 0.25
+    },
+    {
+      "bigram": "NOUN -> X",
+      "count": 127133,
+      "pct": 0.245
+    },
+    {
+      "bigram": "AUX -> ADV",
+      "count": 125230,
+      "pct": 0.242
+    },
+    {
+      "bigram": "PROPN -> PRON",
+      "count": 122860,
+      "pct": 0.237
+    }
+  ],
+  "upos_transition_probabilities": {
+    "ADJ": {
+      "NOUN": {
+        "count": 2626621,
+        "prob": 0.6042
+      },
+      "VERB": {
+        "count": 565839,
+        "prob": 0.1302
+      },
+      "ADJ": {
+        "count": 354133,
+        "prob": 0.0815
+      },
+      "AUX": {
+        "count": 327502,
+        "prob": 0.0753
+      },
+      "ADV": {
+        "count": 82780,
+        "prob": 0.019
+      },
+      "PROPN": {
+        "count": 77146,
+        "prob": 0.0177
+      },
+      "PART": {
+        "count": 69314,
+        "prob": 0.0159
+      },
+      "DET": {
+        "count": 60651,
+        "prob": 0.014
+      },
+      "PRON": {
+        "count": 59385,
+        "prob": 0.0137
+      },
+      "CCONJ": {
+        "count": 55711,
+        "prob": 0.0128
+      },
+      "NUM": {
+        "count": 31140,
+        "prob": 0.0072
+      },
+      "ADP": {
+        "count": 16522,
+        "prob": 0.0038
+      },
+      "X": {
+        "count": 14168,
+        "prob": 0.0033
+      },
+      "SCONJ": {
+        "count": 3600,
+        "prob": 0.0008
+      },
+      "INTJ": {
+        "count": 2033,
+        "prob": 0.0005
+      },
+      "SYM": {
+        "count": 503,
+        "prob": 0.0001
+      }
+    },
+    "ADP": {
+      "NOUN": {
+        "count": 367388,
+        "prob": 0.3492
+      },
+      "VERB": {
+        "count": 233208,
+        "prob": 0.2217
+      },
+      "ADJ": {
+        "count": 100430,
+        "prob": 0.0955
+      },
+      "PRON": {
+        "count": 82995,
+        "prob": 0.0789
+      },
+      "PROPN": {
+        "count": 61195,
+        "prob": 0.0582
+      },
+      "ADV": {
+        "count": 57063,
+        "prob": 0.0542
+      },
+      "DET": {
+        "count": 55612,
+        "prob": 0.0529
+      },
+      "ADP": {
+        "count": 25745,
+        "prob": 0.0245
+      },
+      "NUM": {
+        "count": 24706,
+        "prob": 0.0235
+      },
+      "AUX": {
+        "count": 11851,
+        "prob": 0.0113
+      },
+      "CCONJ": {
+        "count": 9761,
+        "prob": 0.0093
+      },
+      "X": {
+        "count": 9265,
+        "prob": 0.0088
+      },
+      "PART": {
+        "count": 8062,
+        "prob": 0.0077
+      },
+      "SYM": {
+        "count": 2170,
+        "prob": 0.0021
+      },
+      "SCONJ": {
+        "count": 1386,
+        "prob": 0.0013
+      },
+      "INTJ": {
+        "count": 1221,
+        "prob": 0.0012
+      }
+    },
+    "ADV": {
+      "VERB": {
+        "count": 890984,
+        "prob": 0.3096
+      },
+      "NOUN": {
+        "count": 735753,
+        "prob": 0.2557
+      },
+      "ADJ": {
+        "count": 397419,
+        "prob": 0.1381
+      },
+      "PRON": {
+        "count": 201877,
+        "prob": 0.0702
+      },
+      "ADV": {
+        "count": 201419,
+        "prob": 0.07
+      },
+      "DET": {
+        "count": 158516,
+        "prob": 0.0551
+      },
+      "PROPN": {
+        "count": 89959,
+        "prob": 0.0313
+      },
+      "AUX": {
+        "count": 84031,
+        "prob": 0.0292
+      },
+      "NUM": {
+        "count": 50039,
+        "prob": 0.0174
+      },
+      "X": {
+        "count": 29486,
+        "prob": 0.0102
+      },
+      "ADP": {
+        "count": 18468,
+        "prob": 0.0064
+      },
+      "CCONJ": {
+        "count": 8369,
+        "prob": 0.0029
+      },
+      "PART": {
+        "count": 4400,
+        "prob": 0.0015
+      },
+      "INTJ": {
+        "count": 3661,
+        "prob": 0.0013
+      },
+      "SCONJ": {
+        "count": 3176,
+        "prob": 0.0011
+      },
+      "SYM": {
+        "count": 165,
+        "prob": 0.0001
+      }
+    },
+    "AUX": {
+      "NOUN": {
+        "count": 456220,
+        "prob": 0.2337
+      },
+      "VERB": {
+        "count": 397025,
+        "prob": 0.2034
+      },
+      "AUX": {
+        "count": 259804,
+        "prob": 0.1331
+      },
+      "ADJ": {
+        "count": 164444,
+        "prob": 0.0842
+      },
+      "PRON": {
+        "count": 161128,
+        "prob": 0.0825
+      },
+      "ADV": {
+        "count": 125230,
+        "prob": 0.0642
+      },
+      "PART": {
+        "count": 93347,
+        "prob": 0.0478
+      },
+      "PROPN": {
+        "count": 78485,
+        "prob": 0.0402
+      },
+      "DET": {
+        "count": 69139,
+        "prob": 0.0354
+      },
+      "CCONJ": {
+        "count": 67218,
+        "prob": 0.0344
+      },
+      "ADP": {
+        "count": 37592,
+        "prob": 0.0193
+      },
+      "NUM": {
+        "count": 23210,
+        "prob": 0.0119
+      },
+      "X": {
+        "count": 8870,
+        "prob": 0.0045
+      },
+      "SCONJ": {
+        "count": 6947,
+        "prob": 0.0036
+      },
+      "INTJ": {
+        "count": 3136,
+        "prob": 0.0016
+      },
+      "SYM": {
+        "count": 317,
+        "prob": 0.0002
+      }
+    },
+    "CCONJ": {
+      "NOUN": {
+        "count": 441026,
+        "prob": 0.4256
+      },
+      "PRON": {
+        "count": 129608,
+        "prob": 0.1251
+      },
+      "PROPN": {
+        "count": 116662,
+        "prob": 0.1126
+      },
+      "ADJ": {
+        "count": 112149,
+        "prob": 0.1082
+      },
+      "DET": {
+        "count": 60344,
+        "prob": 0.0582
+      },
+      "VERB": {
+        "count": 56587,
+        "prob": 0.0546
+      },
+      "ADV": {
+        "count": 55971,
+        "prob": 0.054
+      },
+      "NUM": {
+        "count": 19251,
+        "prob": 0.0186
+      },
+      "CCONJ": {
+        "count": 14979,
+        "prob": 0.0145
+      },
+      "SCONJ": {
+        "count": 8876,
+        "prob": 0.0086
+      },
+      "PART": {
+        "count": 6833,
+        "prob": 0.0066
+      },
+      "ADP": {
+        "count": 5010,
+        "prob": 0.0048
+      },
+      "X": {
+        "count": 4165,
+        "prob": 0.004
+      },
+      "AUX": {
+        "count": 2431,
+        "prob": 0.0023
+      },
+      "INTJ": {
+        "count": 1908,
+        "prob": 0.0018
+      },
+      "SYM": {
+        "count": 396,
+        "prob": 0.0004
+      }
+    },
+    "DET": {
+      "NOUN": {
+        "count": 1456842,
+        "prob": 0.7772
+      },
+      "ADJ": {
+        "count": 155765,
+        "prob": 0.0831
+      },
+      "VERB": {
+        "count": 77772,
+        "prob": 0.0415
+      },
+      "DET": {
+        "count": 41794,
+        "prob": 0.0223
+      },
+      "PRON": {
+        "count": 32497,
+        "prob": 0.0173
+      },
+      "PROPN": {
+        "count": 32258,
+        "prob": 0.0172
+      },
+      "ADV": {
+        "count": 25725,
+        "prob": 0.0137
+      },
+      "NUM": {
+        "count": 20745,
+        "prob": 0.0111
+      },
+      "ADP": {
+        "count": 15519,
+        "prob": 0.0083
+      },
+      "SCONJ": {
+        "count": 4861,
+        "prob": 0.0026
+      },
+      "AUX": {
+        "count": 4027,
+        "prob": 0.0021
+      },
+      "X": {
+        "count": 3857,
+        "prob": 0.0021
+      },
+      "CCONJ": {
+        "count": 1604,
+        "prob": 0.0009
+      },
+      "PART": {
+        "count": 875,
+        "prob": 0.0005
+      },
+      "INTJ": {
+        "count": 206,
+        "prob": 0.0001
+      },
+      "SYM": {
+        "count": 98,
+        "prob": 0.0001
+      }
+    },
+    "INTJ": {
+      "NOUN": {
+        "count": 53414,
+        "prob": 0.2417
+      },
+      "PRON": {
+        "count": 43630,
+        "prob": 0.1974
+      },
+      "VERB": {
+        "count": 31233,
+        "prob": 0.1413
+      },
+      "DET": {
+        "count": 20765,
+        "prob": 0.094
+      },
+      "ADV": {
+        "count": 17492,
+        "prob": 0.0792
+      },
+      "PROPN": {
+        "count": 14481,
+        "prob": 0.0655
+      },
+      "ADJ": {
+        "count": 13511,
+        "prob": 0.0611
+      },
+      "INTJ": {
+        "count": 8371,
+        "prob": 0.0379
+      },
+      "SCONJ": {
+        "count": 5284,
+        "prob": 0.0239
+      },
+      "PART": {
+        "count": 5021,
+        "prob": 0.0227
+      },
+      "CCONJ": {
+        "count": 3259,
+        "prob": 0.0147
+      },
+      "NUM": {
+        "count": 2035,
+        "prob": 0.0092
+      },
+      "ADP": {
+        "count": 1371,
+        "prob": 0.0062
+      },
+      "AUX": {
+        "count": 712,
+        "prob": 0.0032
+      },
+      "X": {
+        "count": 396,
+        "prob": 0.0018
+      },
+      "SYM": {
+        "count": 14,
+        "prob": 0.0001
+      }
+    },
+    "NOUN": {
+      "VERB": {
+        "count": 6821267,
+        "prob": 0.3487
+      },
+      "NOUN": {
+        "count": 6438482,
+        "prob": 0.3292
+      },
+      "ADJ": {
+        "count": 1712739,
+        "prob": 0.0876
+      },
+      "ADV": {
+        "count": 949815,
+        "prob": 0.0486
+      },
+      "PRON": {
+        "count": 666054,
+        "prob": 0.0341
+      },
+      "PROPN": {
+        "count": 560803,
+        "prob": 0.0287
+      },
+      "AUX": {
+        "count": 537394,
+        "prob": 0.0275
+      },
+      "ADP": {
+        "count": 517160,
+        "prob": 0.0264
+      },
+      "DET": {
+        "count": 420768,
+        "prob": 0.0215
+      },
+      "CCONJ": {
+        "count": 345502,
+        "prob": 0.0177
+      },
+      "NUM": {
+        "count": 339510,
+        "prob": 0.0174
+      },
+      "X": {
+        "count": 127133,
+        "prob": 0.0065
+      },
+      "PART": {
+        "count": 85451,
+        "prob": 0.0044
+      },
+      "INTJ": {
+        "count": 15051,
+        "prob": 0.0008
+      },
+      "SYM": {
+        "count": 12565,
+        "prob": 0.0006
+      },
+      "SCONJ": {
+        "count": 10592,
+        "prob": 0.0005
+      }
+    },
+    "NUM": {
+      "NOUN": {
+        "count": 672666,
+        "prob": 0.6847
+      },
+      "NUM": {
+        "count": 88404,
+        "prob": 0.09
+      },
+      "VERB": {
+        "count": 67313,
+        "prob": 0.0685
+      },
+      "ADJ": {
+        "count": 60857,
+        "prob": 0.0619
+      },
+      "ADV": {
+        "count": 21246,
+        "prob": 0.0216
+      },
+      "PROPN": {
+        "count": 21214,
+        "prob": 0.0216
+      },
+      "PRON": {
+        "count": 10436,
+        "prob": 0.0106
+      },
+      "DET": {
+        "count": 8789,
+        "prob": 0.0089
+      },
+      "AUX": {
+        "count": 8218,
+        "prob": 0.0084
+      },
+      "ADP": {
+        "count": 7348,
+        "prob": 0.0075
+      },
+      "SYM": {
+        "count": 4443,
+        "prob": 0.0045
+      },
+      "CCONJ": {
+        "count": 4402,
+        "prob": 0.0045
+      },
+      "PART": {
+        "count": 3106,
+        "prob": 0.0032
+      },
+      "SCONJ": {
+        "count": 1659,
+        "prob": 0.0017
+      },
+      "X": {
+        "count": 1633,
+        "prob": 0.0017
+      },
+      "INTJ": {
+        "count": 728,
+        "prob": 0.0007
+      }
+    },
+    "PART": {
+      "VERB": {
+        "count": 93219,
+        "prob": 0.2509
+      },
+      "NOUN": {
+        "count": 75044,
+        "prob": 0.202
+      },
+      "PART": {
+        "count": 49344,
+        "prob": 0.1328
+      },
+      "AUX": {
+        "count": 37311,
+        "prob": 0.1004
+      },
+      "PRON": {
+        "count": 29507,
+        "prob": 0.0794
+      },
+      "CCONJ": {
+        "count": 24465,
+        "prob": 0.0658
+      },
+      "ADJ": {
+        "count": 14256,
+        "prob": 0.0384
+      },
+      "ADP": {
+        "count": 11305,
+        "prob": 0.0304
+      },
+      "ADV": {
+        "count": 11280,
+        "prob": 0.0304
+      },
+      "DET": {
+        "count": 7156,
+        "prob": 0.0193
+      },
+      "PROPN": {
+        "count": 6794,
+        "prob": 0.0183
+      },
+      "SCONJ": {
+        "count": 3677,
+        "prob": 0.0099
+      },
+      "SYM": {
+        "count": 3442,
+        "prob": 0.0093
+      },
+      "NUM": {
+        "count": 3096,
+        "prob": 0.0083
+      },
+      "INTJ": {
+        "count": 1439,
+        "prob": 0.0039
+      },
+      "X": {
+        "count": 243,
+        "prob": 0.0007
+      }
+    },
+    "PRON": {
+      "NOUN": {
+        "count": 934674,
+        "prob": 0.2875
+      },
+      "VERB": {
+        "count": 746872,
+        "prob": 0.2297
+      },
+      "ADV": {
+        "count": 352856,
+        "prob": 0.1085
+      },
+      "PRON": {
+        "count": 322748,
+        "prob": 0.0993
+      },
+      "ADJ": {
+        "count": 295697,
+        "prob": 0.091
+      },
+      "ADP": {
+        "count": 162241,
+        "prob": 0.0499
+      },
+      "DET": {
+        "count": 149145,
+        "prob": 0.0459
+      },
+      "AUX": {
+        "count": 84638,
+        "prob": 0.026
+      },
+      "PROPN": {
+        "count": 84410,
+        "prob": 0.026
+      },
+      "NUM": {
+        "count": 49028,
+        "prob": 0.0151
+      },
+      "X": {
+        "count": 20403,
+        "prob": 0.0063
+      },
+      "PART": {
+        "count": 15671,
+        "prob": 0.0048
+      },
+      "CCONJ": {
+        "count": 12984,
+        "prob": 0.004
+      },
+      "SCONJ": {
+        "count": 11859,
+        "prob": 0.0036
+      },
+      "INTJ": {
+        "count": 7608,
+        "prob": 0.0023
+      },
+      "SYM": {
+        "count": 334,
+        "prob": 0.0001
+      }
+    },
+    "PROPN": {
+      "NOUN": {
+        "count": 1021244,
+        "prob": 0.3977
+      },
+      "PROPN": {
+        "count": 474955,
+        "prob": 0.185
+      },
+      "VERB": {
+        "count": 340372,
+        "prob": 0.1326
+      },
+      "ADJ": {
+        "count": 158356,
+        "prob": 0.0617
+      },
+      "ADV": {
+        "count": 131904,
+        "prob": 0.0514
+      },
+      "PRON": {
+        "count": 122860,
+        "prob": 0.0479
+      },
+      "CCONJ": {
+        "count": 79706,
+        "prob": 0.031
+      },
+      "DET": {
+        "count": 77340,
+        "prob": 0.0301
+      },
+      "NUM": {
+        "count": 64137,
+        "prob": 0.025
+      },
+      "ADP": {
+        "count": 37292,
+        "prob": 0.0145
+      },
+      "AUX": {
+        "count": 24164,
+        "prob": 0.0094
+      },
+      "X": {
+        "count": 11109,
+        "prob": 0.0043
+      },
+      "INTJ": {
+        "count": 9539,
+        "prob": 0.0037
+      },
+      "PART": {
+        "count": 5723,
+        "prob": 0.0022
+      },
+      "SCONJ": {
+        "count": 4594,
+        "prob": 0.0018
+      },
+      "SYM": {
+        "count": 4289,
+        "prob": 0.0017
+      }
+    },
+    "SCONJ": {
+      "NOUN": {
+        "count": 77781,
+        "prob": 0.3369
+      },
+      "PRON": {
+        "count": 48922,
+        "prob": 0.2119
+      },
+      "DET": {
+        "count": 28123,
+        "prob": 0.1218
+      },
+      "PROPN": {
+        "count": 24096,
+        "prob": 0.1044
+      },
+      "ADJ": {
+        "count": 15687,
+        "prob": 0.0679
+      },
+      "ADV": {
+        "count": 11242,
+        "prob": 0.0487
+      },
+      "VERB": {
+        "count": 8543,
+        "prob": 0.037
+      },
+      "SCONJ": {
+        "count": 5025,
+        "prob": 0.0218
+      },
+      "NUM": {
+        "count": 4226,
+        "prob": 0.0183
+      },
+      "ADP": {
+        "count": 2060,
+        "prob": 0.0089
+      },
+      "INTJ": {
+        "count": 1631,
+        "prob": 0.0071
+      },
+      "PART": {
+        "count": 1541,
+        "prob": 0.0067
+      },
+      "CCONJ": {
+        "count": 937,
+        "prob": 0.0041
+      },
+      "X": {
+        "count": 705,
+        "prob": 0.0031
+      },
+      "SYM": {
+        "count": 230,
+        "prob": 0.001
+      },
+      "AUX": {
+        "count": 121,
+        "prob": 0.0005
+      }
+    },
+    "SYM": {
+      "NOUN": {
+        "count": 11828,
+        "prob": 0.3405
+      },
+      "NUM": {
+        "count": 5120,
+        "prob": 0.1474
+      },
+      "SYM": {
+        "count": 4819,
+        "prob": 0.1387
+      },
+      "PART": {
+        "count": 3127,
+        "prob": 0.09
+      },
+      "ADP": {
+        "count": 2806,
+        "prob": 0.0808
+      },
+      "PROPN": {
+        "count": 2601,
+        "prob": 0.0749
+      },
+      "CCONJ": {
+        "count": 1034,
+        "prob": 0.0298
+      },
+      "VERB": {
+        "count": 870,
+        "prob": 0.025
+      },
+      "ADJ": {
+        "count": 861,
+        "prob": 0.0248
+      },
+      "DET": {
+        "count": 488,
+        "prob": 0.014
+      },
+      "PRON": {
+        "count": 448,
+        "prob": 0.0129
+      },
+      "ADV": {
+        "count": 333,
+        "prob": 0.0096
+      },
+      "AUX": {
+        "count": 165,
+        "prob": 0.0047
+      },
+      "SCONJ": {
+        "count": 161,
+        "prob": 0.0046
+      },
+      "INTJ": {
+        "count": 47,
+        "prob": 0.0014
+      },
+      "X": {
+        "count": 31,
+        "prob": 0.0009
+      }
+    },
+    "VERB": {
+      "NOUN": {
+        "count": 3100736,
+        "prob": 0.2785
+      },
+      "VERB": {
+        "count": 3054145,
+        "prob": 0.2743
+      },
+      "AUX": {
+        "count": 1819876,
+        "prob": 0.1635
+      },
+      "ADJ": {
+        "count": 809800,
+        "prob": 0.0727
+      },
+      "PRON": {
+        "count": 499488,
+        "prob": 0.0449
+      },
+      "ADV": {
+        "count": 461541,
+        "prob": 0.0415
+      },
+      "PROPN": {
+        "count": 329112,
+        "prob": 0.0296
+      },
+      "DET": {
+        "count": 252759,
+        "prob": 0.0227
+      },
+      "PART": {
+        "count": 216821,
+        "prob": 0.0195
+      },
+      "ADP": {
+        "count": 192136,
+        "prob": 0.0173
+      },
+      "CCONJ": {
+        "count": 181115,
+        "prob": 0.0163
+      },
+      "NUM": {
+        "count": 122182,
+        "prob": 0.011
+      },
+      "X": {
+        "count": 55530,
+        "prob": 0.005
+      },
+      "SCONJ": {
+        "count": 18418,
+        "prob": 0.0017
+      },
+      "INTJ": {
+        "count": 18386,
+        "prob": 0.0017
+      },
+      "SYM": {
+        "count": 1360,
+        "prob": 0.0001
+      }
+    },
+    "X": {
+      "VERB": {
+        "count": 220479,
+        "prob": 0.6981
+      },
+      "NOUN": {
+        "count": 35405,
+        "prob": 0.1121
+      },
+      "AUX": {
+        "count": 15664,
+        "prob": 0.0496
+      },
+      "ADJ": {
+        "count": 11277,
+        "prob": 0.0357
+      },
+      "NUM": {
+        "count": 11023,
+        "prob": 0.0349
+      },
+      "ADV": {
+        "count": 6746,
+        "prob": 0.0214
+      },
+      "ADP": {
+        "count": 5792,
+        "prob": 0.0183
+      },
+      "PROPN": {
+        "count": 3878,
+        "prob": 0.0123
+      },
+      "DET": {
+        "count": 1931,
+        "prob": 0.0061
+      },
+      "PRON": {
+        "count": 1092,
+        "prob": 0.0035
+      },
+      "INTJ": {
+        "count": 939,
+        "prob": 0.003
+      },
+      "X": {
+        "count": 862,
+        "prob": 0.0027
+      },
+      "CCONJ": {
+        "count": 618,
+        "prob": 0.002
+      },
+      "PART": {
+        "count": 77,
+        "prob": 0.0002
+      },
+      "SCONJ": {
+        "count": 59,
+        "prob": 0.0002
+      },
+      "SYM": {
+        "count": 1,
+        "prob": 0.0
+      }
+    }
+  },
+  "morph_bigrams_top100": [
+    {
+      "bigram": "ADJ -> NOUN[Case=Nom]",
+      "count": 945691
+    },
+    {
+      "bigram": "NOUN[Case=Nom] -> NOUN[Case=Nom]",
+      "count": 701708
+    },
+    {
+      "bigram": "NOUN[Case=Nom] -> VERB[VerbForm=Conv]",
+      "count": 536195
+    },
+    {
+      "bigram": "NOUN[Case=Nom] -> ADJ",
+      "count": 394711
+    },
+    {
+      "bigram": "ADV -> ADJ",
+      "count": 388337
+    },
+    {
+      "bigram": "VERB[VerbForm=Conv] -> NOUN[Case=Nom]",
+      "count": 376083
+    },
+    {
+      "bigram": "NOUN[Case=Nom] -> NOUN[Case=Nom,Poss]",
+      "count": 369814
+    },
+    {
+      "bigram": "VERB[VerbForm=Conv] -> VERB[VerbForm=Conv]",
+      "count": 362606
+    },
+    {
+      "bigram": "NOUN[Case=Nom,Poss] -> ADJ",
+      "count": 352080
+    },
+    {
+      "bigram": "VERB[Tense=Past,VerbForm=Part] -> NOUN[Case=Nom]",
+      "count": 345886
+    },
+    {
+      "bigram": "ADJ -> ADJ",
+      "count": 345825
+    },
+    {
+      "bigram": "VERB[VerbForm=Inf] -> AUX[Mood=Ind,Number=Sing,Tense=Pres,VerbForm=Fin]",
+      "count": 328311
+    },
+    {
+      "bigram": "PROPN[Case=Nom] -> PROPN[Case=Nom]",
+      "count": 319954
+    },
+    {
+      "bigram": "VERB[VerbForm=Inf] -> AUX[Mood=Ind,Number=Sing,Tense=Past,VerbForm=Fin]",
+      "count": 312137
+    },
+    {
+      "bigram": "NOUN[Case=Nom] -> VERB[Mood=Ind,Number=Sing,Tense=Past,VerbForm=Fin]",
+      "count": 296096
+    },
+    {
+      "bigram": "VERB[VerbForm=Conv] -> VERB[VerbForm=Inf]",
+      "count": 292595
+    },
+    {
+      "bigram": "NOUN[Case=Nom] -> VERB[VerbForm=Inf]",
+      "count": 281164
+    },
+    {
+      "bigram": "VERB[VerbForm=Inf] -> VERB[Mood=Ind,Number=Sing,Tense=Past,VerbForm=Fin]",
+      "count": 279013
+    },
+    {
+      "bigram": "ADV -> NOUN[Case=Nom]",
+      "count": 264880
+    },
+    {
+      "bigram": "NOUN[Case=Acc,Poss] -> VERB[VerbForm=Conv]",
+      "count": 261390
+    },
+    {
+      "bigram": "NOUN[Case=Nom] -> VERB[Tense=Past,VerbForm=Part]",
+      "count": 260556
+    },
+    {
+      "bigram": "ADJ -> NOUN[Case=Nom,Poss]",
+      "count": 235236
+    },
+    {
+      "bigram": "NOUN[Case=Nom] -> NOUN[Case=Loc,Poss]",
+      "count": 228603
+    },
+    {
+      "bigram": "VERB[Tense=Past,VerbForm=Part] -> ADJ",
+      "count": 228325
+    },
+    {
+      "bigram": "NUM[NumType=Card] -> NOUN[Case=Nom]",
+      "count": 208525
+    },
+    {
+      "bigram": "NOUN[Case=Nom] -> NOUN[Case=Acc,Poss]",
+      "count": 206525
+    },
+    {
+      "bigram": "NOUN[Case=Gen] -> NOUN[Case=Nom,Poss]",
+      "count": 205426
+    },
+    {
+      "bigram": "NOUN[Case=Nom,Poss] -> NOUN[Case=Nom]",
+      "count": 202196
+    },
+    {
+      "bigram": "VERB[VerbForm=Conv] -> VERB[Mood=Ind,Number=Sing,Tense=Past,VerbForm=Fin]",
+      "count": 200102
+    },
+    {
+      "bigram": "VERB[VerbForm=Inf] -> AUX[Tense=Past,VerbForm=Part]",
+      "count": 192326
+    },
+    {
+      "bigram": "ADV -> ADV",
+      "count": 188942
+    },
+    {
+      "bigram": "NOUN[Case=Dat] -> VERB[VerbForm=Conv]",
+      "count": 185428
+    },
+    {
+      "bigram": "ADJ -> NOUN[Case=Gen]",
+      "count": 184099
+    },
+    {
+      "bigram": "NOUN[Case=Nom] -> ADV",
+      "count": 183768
+    },
+    {
+      "bigram": "PROPN[Case=Nom] -> NOUN[Case=Nom]",
+      "count": 182202
+    },
+    {
+      "bigram": "VERB[VerbForm=Conv] -> ADJ",
+      "count": 180220
+    },
+    {
+      "bigram": "ADV -> VERB[VerbForm=Inf]",
+      "count": 177810
+    },
+    {
+      "bigram": "CCONJ -> NOUN[Case=Nom]",
+      "count": 174487
+    },
+    {
+      "bigram": "ADJ -> NOUN[Case=Dat]",
+      "count": 169388
+    },
+    {
+      "bigram": "DET[PronType=Dem] -> NOUN[Case=Nom]",
+      "count": 168247
+    },
+    {
+      "bigram": "NOUN[Case=Nom] -> VERB[Mood=Ind,Number=Sing,Tense=Pres,VerbForm=Fin]",
+      "count": 167457
+    },
+    {
+      "bigram": "NOUN[Case=Nom] -> CCONJ",
+      "count": 164156
+    },
+    {
+      "bigram": "NOUN[Case=Nom] -> NOUN[Case=Dat,Poss]",
+      "count": 161935
+    },
+    {
+      "bigram": "ADP -> NOUN[Case=Nom]",
+      "count": 152352
+    },
+    {
+      "bigram": "NOUN[Case=Acc,Poss] -> VERB[VerbForm=Inf]",
+      "count": 148025
+    },
+    {
+      "bigram": "DET[PronType=Dem] -> NOUN[Case=Loc]",
+      "count": 146500
+    },
+    {
+      "bigram": "VERB[VerbForm=Conv] -> VERB[Tense=Past,VerbForm=Part]",
+      "count": 145669
+    },
+    {
+      "bigram": "NOUN[Case=Nom,Poss] -> ADV",
+      "count": 144602
+    },
+    {
+      "bigram": "NOUN[Case=Nom,Poss] -> VERB[VerbForm=Conv]",
+      "count": 143352
+    },
+    {
+      "bigram": "ADV -> VERB[Mood=Ind,Number=Sing,Tense=Past,VerbForm=Fin]",
+      "count": 142889
+    },
+    {
+      "bigram": "NOUN[Case=Dat,Poss] -> VERB[VerbForm=Conv]",
+      "count": 141393
+    },
+    {
+      "bigram": "NOUN[Case=Gen] -> ADJ",
+      "count": 134789
+    },
+    {
+      "bigram": "ADJ -> NOUN[Case=Nom,Number=Plur]",
+      "count": 129970
+    },
+    {
+      "bigram": "NOUN[Case=Loc,Poss] -> NOUN[Case=Nom]",
+      "count": 128822
+    },
+    {
+      "bigram": "ADJ -> NOUN[Case=Acc]",
+      "count": 125533
+    },
+    {
+      "bigram": "NOUN[Case=Loc] -> NOUN[Case=Nom]",
+      "count": 125155
+    },
+    {
+      "bigram": "NOUN[Case=Acc] -> VERB[VerbForm=Conv]",
+      "count": 124943
+    },
+    {
+      "bigram": "NOUN[Case=Nom] -> ADP",
+      "count": 124285
+    },
+    {
+      "bigram": "ADJ -> VERB[VerbForm=Conv]",
+      "count": 123910
+    },
+    {
+      "bigram": "VERB[Tense=Past,VerbForm=Part] -> NOUN[Case=Nom,Poss]",
+      "count": 123132
+    },
+    {
+      "bigram": "NOUN[Case=Dat] -> NOUN[Case=Nom]",
+      "count": 119836
+    },
+    {
+      "bigram": "NOUN[Case=Gen] -> NOUN[Case=Acc,Poss]",
+      "count": 118808
+    },
+    {
+      "bigram": "ADV -> VERB[VerbForm=Conv]",
+      "count": 118741
+    },
+    {
+      "bigram": "DET[PronType=Ind] -> NOUN[Case=Nom]",
+      "count": 117265
+    },
+    {
+      "bigram": "ADJ -> NOUN[Case=Loc]",
+      "count": 117156
+    },
+    {
+      "bigram": "NOUN[Case=Dat,Poss] -> NOUN[Case=Nom]",
+      "count": 116430
+    },
+    {
+      "bigram": "NOUN[Case=Nom] -> NOUN[Case=Dat]",
+      "count": 116414
+    },
+    {
+      "bigram": "NOUN[Case=Loc,Poss] -> ADJ",
+      "count": 115793
+    },
+    {
+      "bigram": "ADJ -> NOUN[Case=Acc,Poss]",
+      "count": 114179
+    },
+    {
+      "bigram": "NOUN[Case=Nom] -> NOUN[Case=Gen,Poss]",
+      "count": 112948
+    },
+    {
+      "bigram": "CCONJ -> ADJ",
+      "count": 111183
+    },
+    {
+      "bigram": "VERB[VerbForm=Conv] -> ADV",
+      "count": 107132
+    },
+    {
+      "bigram": "NOUN[Case=Dat] -> VERB[VerbForm=Inf]",
+      "count": 106540
+    },
+    {
+      "bigram": "VERB[VerbForm=Conv] -> NOUN[Case=Dat]",
+      "count": 106250
+    },
+    {
+      "bigram": "NOUN[Case=Dat] -> VERB[Mood=Ind,Number=Sing,Tense=Past,VerbForm=Fin]",
+      "count": 105024
+    },
+    {
+      "bigram": "NOUN[Case=Gen] -> NOUN[Case=Dat,Poss]",
+      "count": 103792
+    },
+    {
+      "bigram": "NOUN[Case=Gen] -> NOUN[Case=Loc,Poss]",
+      "count": 102699
+    },
+    {
+      "bigram": "VERB[VerbForm=Conv] -> VERB[Mood=Ind,Number=Sing,Tense=Pres,VerbForm=Fin]",
+      "count": 100065
+    },
+    {
+      "bigram": "ADP -> ADJ",
+      "count": 99240
+    },
+    {
+      "bigram": "VERB[VerbForm=Conv] -> NOUN[Case=Acc,Poss]",
+      "count": 99230
+    },
+    {
+      "bigram": "ADJ -> AUX[Mood=Ind,Number=Sing,Tense=Past,VerbForm=Fin]",
+      "count": 98823
+    },
+    {
+      "bigram": "NOUN[Case=Nom] -> NOUN[Case=Gen]",
+      "count": 98073
+    },
+    {
+      "bigram": "NOUN[Case=Nom] -> PROPN[Case=Nom]",
+      "count": 97447
+    },
+    {
+      "bigram": "NOUN[Case=Loc] -> ADJ",
+      "count": 96661
+    },
+    {
+      "bigram": "ADJ -> AUX[Mood=Ind,Number=Sing,Tense=Pres,VerbForm=Fin]",
+      "count": 93563
+    },
+    {
+      "bigram": "NOUN[Case=Abl] -> VERB[VerbForm=Conv]",
+      "count": 93376
+    },
+    {
+      "bigram": "NOUN[Case=Acc,Poss] -> VERB[Mood=Ind,Number=Sing,Tense=Past,VerbForm=Fin]",
+      "count": 92986
+    },
+    {
+      "bigram": "NOUN[Case=Dat] -> ADP",
+      "count": 91741
+    },
+    {
+      "bigram": "NOUN[Case=Nom,Poss] -> PROPN[Case=Nom]",
+      "count": 91619
+    },
+    {
+      "bigram": "NOUN[Case=Nom] -> NOUN[Case=Abl,Poss]",
+      "count": 91102
+    },
+    {
+      "bigram": "NOUN[Case=Dat] -> VERB[Tense=Past,VerbForm=Part]",
+      "count": 90922
+    },
+    {
+      "bigram": "ADJ -> VERB[Tense=Past,VerbForm=Part]",
+      "count": 89664
+    },
+    {
+      "bigram": "VERB[VerbForm=Inf] -> VERB[Tense=Past,VerbForm=Part]",
+      "count": 86812
+    },
+    {
+      "bigram": "PROPN[Case=Nom] -> NOUN[Case=Nom,Poss]",
+      "count": 84930
+    },
+    {
+      "bigram": "PROPN[Case=Nom] -> ADV",
+      "count": 83162
+    },
+    {
+      "bigram": "VERB[Tense=Past,VerbForm=Part] -> PROPN[Case=Nom]",
+      "count": 82978
+    },
+    {
+      "bigram": "ADV -> VERB[Mood=Ind,Number=Sing,Tense=Pres,VerbForm=Fin]",
+      "count": 82561
+    },
+    {
+      "bigram": "VERB[VerbForm=Inf] -> VERB[Mood=Ind,Number=Sing,Tense=Pres,VerbForm=Fin]",
+      "count": 81728
+    },
+    {
+      "bigram": "ADJ -> NOUN[Case=Abl]",
+      "count": 81285
+    },
+    {
+      "bigram": "NOUN[Case=Nom,Poss] -> VERB[VerbForm=Inf]",
+      "count": 80349
+    }
+  ]
+}

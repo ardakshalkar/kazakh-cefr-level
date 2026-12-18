@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kazakh-cefr-level"
+version = "0.1.0"
+description = "Kazakh CEFR level detection: word-level dictionary, sentence-level scorer and POS pattern profile"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT (code); CC BY 4.0 (data)" }
+authors = [{ name = "Ardak Shalkarbayuly" }]
+keywords = ["kazakh", "cefr", "readability", "nlp", "language-learning"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Natural Language :: Kazakh",
+    "Topic :: Text Processing :: Linguistic",
+]
+dependencies = []
+
+[project.optional-dependencies]
+parser = ["stanza>=1.5"]
+test = ["pytest"]
+
+[project.scripts]
+kazakh-cefr = "kazakh_cefr.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+kazakh_cefr = ["data/*"]

@@ -1,0 +1,9 @@
+The data files in this repository (src/kazakh_cefr/data/* and data/*) are
+licensed under the Creative Commons Attribution 4.0 International License
+(CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+Copyright (c) 2026 Ardak Shalkarbayuly
+
+Attribution: "kazakh-cefr-level" (https://github.com/ardakshalkar/kazakh-cefr-level).
+Frequency counts include text from ISSAI KazNERD and KazSAnDRA (CC BY 4.0);
+see DATA_CARD.md for all upstream sources.
