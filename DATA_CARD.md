@@ -33,6 +33,7 @@ Tokens are lower-cased Kazakh Cyrillic word forms. Inflected forms are counted s
 - `Corpus Lexicon`
 - `Base Lemma Inherited`
 - `Pedagogical Override`: 9 manual corrections
+- Thematic rules such as `A1 Core Family` or `A2 Clothing`: core learner vocabulary pinned to a level
 
 Level counts: A1 950, A2 11,522, B1 9,590, B2 4,651, C1 3,747.
 
@@ -50,7 +51,7 @@ Contains:
 ### `sentence_levels_features.csv.gz`
 There are 35,974 sentences, each with `id, source, domain, level, morph_level, score, word_count, char_count, avg_word_len, avg_lexical_level` and nine morphological ratios.
 
-`source` is a corpus or book title. `level` comes from `kazakh_cefr.sentence.analyze_sentence` (see README), which reproduces every row. Sentence text is withheld because several sources do not permit redistribution.
+`source` is a corpus or book title. `level` was computed with `kazakh_cefr.sentence.analyze_sentence` and the bundled dictionary at release time (see README). Sentence text is withheld because several sources do not permit redistribution.
 
 | Domain | Sentences |
 |---|---|

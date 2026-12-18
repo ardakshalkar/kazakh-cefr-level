@@ -65,7 +65,7 @@ def test_grammar_check_tokens_without_parser():
     assert cut["is_valid"] is False
 
 
-def test_dataset_levels_match_features():
+def test_sentence_features_file():
     path = os.path.join(ROOT, "data", "sentence_levels_features.csv.gz")
     with gzip.open(path, "rt", encoding="utf-8") as fp:
         rows = list(csv.DictReader(fp))

@@ -12,8 +12,6 @@ Estimate the CEFR level (A1–C2) of Kazakh words, sentences and texts. The repo
 
 ```bash
 pip install git+https://github.com/ardakshalkar/kazakh-cefr-level.git
-# grammar checker on raw text also needs a UD parser:
-pip install "kazakh-cefr-level[parser] @ git+https://github.com/ardakshalkar/kazakh-cefr-level.git"
 ```
 
 The core package uses only the Python standard library (Python ≥ 3.9).
@@ -58,15 +56,15 @@ transition_prob("ADJ", "NOUN")     # 0.6042
 score_upos_sequence(["NOUN", "NOUN", "VERB"])
 ```
 
-### Grammar and completeness check
+### Grammar and completeness check (experimental)
 
 ```python
 from kazakh_cefr import grammar
-nlp = grammar.build_pipeline("kaz")                       # needs the [parser] extra
-grammar.check_text("Бала үйге келді.", nlp, grammar.load_profile())
-# or on pre-parsed CoNLL-U style tokens (no parser needed):
+# tokens: CoNLL-U style dicts with id, form, lemma, upos, feats, head, deprel
 grammar.check_tokens(tokens, grammar.load_profile())
 ```
+
+The checker works on sentences that have already been parsed with UD (Universal Dependencies). Use whatever Kazakh UD parser you prefer, such as UDPipe or Stanza. `grammar.build_pipeline()` and `kazakh-cefr check` try to call TurkicNLP or Stanza on raw text, but this path is **not tested yet**. Stanza's Kazakh model currently fails to load with PyTorch ≥ 2.6.
 
 The checker flags truncated sentences (dangling converbs, cases or postpositions, unclosed quotes), genitive–possessive agreement problems and improbable POS transitions.
 
@@ -76,7 +74,7 @@ The checker flags truncated sentences (dangling converbs, cases or postpositions
 kazakh-cefr level "Бала үйге келді." --lexical
 kazakh-cefr word кітап деп
 kazakh-cefr patterns -n 10 --short
-kazakh-cefr check "Бала үйге келді."
+kazakh-cefr check "Бала үйге келді."    # experimental, needs a working UD parser
 ```
 
 ## How levels are assigned
@@ -102,7 +100,7 @@ score = 1.1·words + 2·avg_word_len
       + 30·complex_converb(-ғандықтан) + 10·conditional(-са/-се) − 2·simple_past     (ratios per word)
 ```
 
-Bands: A1 < 13 ≤ A2 < 20 ≤ B1 < 30 ≤ B2 < 42 ≤ C1 < 55 ≤ C2. This code labelled the sentence dataset, and the test suite checks that it still reproduces those labels.
+Bands: A1 < 13 ≤ A2 < 20 ≤ B1 < 30 ≤ B2 < 42 ≤ C1 < 55 ≤ C2. The levels in the sentence dataset were computed with this exact function (`kazakh_cefr.sentence.analyze_sentence`) and the bundled dictionary at release time.
 
 ## Data
 
